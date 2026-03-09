@@ -14,6 +14,8 @@ find_package(glm CONFIG REQUIRED)
 set(LIB_FILES
   "${CMAKE_SOURCE_DIR}/src/Libs/Shader.cpp"
   "${CMAKE_SOURCE_DIR}/src/Libs/Window.cpp"
+  "${CMAKE_SOURCE_DIR}/src/Libs/Mesh.cpp"
+  "${CMAKE_SOURCE_DIR}/src/Libs/stb_image.cpp"
 )
 
 add_executable(AdvancedCGStarter
